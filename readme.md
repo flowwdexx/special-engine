@@ -87,6 +87,7 @@ Created by **Flowdex**.
 - ChatGPT
 - Claude
 - Flowdex
+- sa_lo456, nansik - moral support ❤
 
 ## Status
 
