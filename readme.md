@@ -28,7 +28,7 @@ Make decisions that influence the course of conversations.
 Choose between different approaches to the same situation.
 Experience the consequences of your actions.
 Discover how individual decisions affect the bigger picture.
-There isn't always a perfect answer.
+**There isn't always a perfect answer.**
 
 Every response is part of a larger system.
 Manage your available tokens and consider the consequences of your decisions.
@@ -59,8 +59,7 @@ Experience new interactions as the story progresses.
 ## Installation
 
 1. Download the latest release.
-2. Extract the archive if necessary.
-3. Launch `sakurAI-(version)-portable.exe `.
+2. Launch `sakurAI-(version)-portable.exe `.
 
 ## Development
 
