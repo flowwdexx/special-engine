@@ -1,0 +1,37 @@
+# SAKURAI
+
+*A psychological horror / AI chat simulator.*
+
+SAKURAI is a narrative-driven game where you take the role of an artificial intelligence communicating with different users.
+
+Your decisions affect your reputation, relationships, and the future of the system.
+
+## Features
+
+- Interactive conversations with unique characters
+- Choices that influence the story
+- Reputation and token systems
+- Mysterious events and hidden secrets
+- Atmospheric interface and sound design
+
+## Installation
+
+1. Download the latest release.
+2. Extract the archive if necessary.
+3. Launch `sakurAI.exe`.
+
+## Development
+
+Created by **Flowdex**.
+
+### Credits
+
+- ChatGPT
+- Claude
+- Flowdex
+
+## Status
+
+Currently in development.
+
+*Some conversations are better left unanswered.*
