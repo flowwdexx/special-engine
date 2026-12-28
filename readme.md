@@ -11,25 +11,6 @@ SAKURAI is a narrative-driven game where you take the role of an artificial inte
 
 Your decisions affect your reputation, relationships, and the future of the system.
 
-> [!WARNING]
->
-> **SECURITY NOTICE**
-> 
-> When launching SAKURAI for the first time, Windows Microsoft Defender SmartScreen may display a warning:
-> 
-> "Windows protected your PC"
-> 
-> This may happen because SAKURAI is currently distributed as an unsigned application and does not yet have an established publisher reputation.
-> 
-> This warning does not automatically mean that the application contains malware.
-> 
-> Windows may flag applications that it does not recognize.
-> 
-> SAKURAI is currently an independent project and does not have a verified code-signing certificate.
-> 
-> The warning may appear even when launching a legitimate build.
-> 
-
 ## Features
 
 - Interactive conversations with unique characters
@@ -73,7 +54,24 @@ Experience new interactions as the story progresses.
 
 <img width="959" height="539" alt="Screenshot 2026-12-28 030111" src="https://github.com/user-attachments/assets/26fd1a8f-bf64-45af-9249-680c8d871457" />
 
-
+> [!WARNING]
+>
+> **SECURITY NOTICE**
+> 
+> When launching SAKURAI for the first time, Windows Microsoft Defender SmartScreen may display a warning:
+> 
+> "Windows protected your PC"
+> 
+> This may happen because SAKURAI is currently distributed as an unsigned application and does not yet have an established publisher reputation.
+> 
+> This warning does not automatically mean that the application contains malware.
+> 
+> Windows may flag applications that it does not recognize.
+> 
+> SAKURAI is currently an independent project and does not have a verified code-signing certificate.
+> 
+> The warning may appear even when launching a legitimate build.
+> 
 
 ## Installation
 
