@@ -59,7 +59,7 @@ Experience new interactions as the story progresses.
 
 1. Download the latest release.
 2. Extract the archive if necessary.
-3. Launch `sakurAI.exe`.
+3. Launch `sakurAI-(version)-portable.exe `.
 
 ## Development
 
