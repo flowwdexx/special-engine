@@ -1,4 +1,7 @@
-# SAKURAI
+<img width="630" height="500" alt="Без названия533_20261228031638" src="https://github.com/user-attachments/assets/dbd81b75-c49a-4379-acd6-bce348b9a29c" />
+
+
+
 
 *A psychological horror / AI chat simulator.*
 
