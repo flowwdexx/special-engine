@@ -1,4 +1,5 @@
-<img width="2000" height="1500" alt="Без названия535_20261228032057" src="https://github.com/user-attachments/assets/dcf10029-d324-4155-90a0-65f0fc714454" />
+<img width="2000" height="863" alt="Без названия535_20261228032057-2" src="https://github.com/user-attachments/assets/e434e49c-2991-45e9-bc22-77a70931bd71" />
+
 
 
 
