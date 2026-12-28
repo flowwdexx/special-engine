@@ -18,6 +18,35 @@ Your decisions affect your reputation, relationships, and the future of the syst
 - Mysterious events and hidden secrets
 - Atmospheric interface and sound design
 
+Every conversation is an opportunity to make a decision.
+Communicate with different users, discover their personalities, understand their problems and decide how SAKURAI should respond.
+Not every request is ordinary. Some conversations may become more complicated than they initially appear.
+
+Your responses matter.
+Make decisions that influence the course of conversations.
+Choose between different approaches to the same situation.
+Experience the consequences of your actions.
+Discover how individual decisions affect the bigger picture.
+There isn't always a perfect answer.
+
+Every response is part of a larger system.
+Manage your available tokens and consider the consequences of your decisions.
+Your performance influences the resources you receive, making every interaction part of the game's progression.
+
+Your actions shape how the outside world perceives SAKURAI.
+Positive decisions can improve public opinion.
+Questionable behavior can damage your reputation.
+Users may react differently depending on your previous actions.
+Your decisions can influence how others perceive the system.
+A single conversation can have consequences beyond the chat window.
+
+The world doesn't revolve around a single conversation.
+Meet different users with individual personalities.
+Encounter returning users.
+Receive new requests as the system grows.
+Discover connections between seemingly unrelated conversations.
+Experience new interactions as the story progresses.
+
 ## Screenshots
 
 <img width="959" height="539" alt="Screenshot 2026-12-28 030004" src="https://github.com/user-attachments/assets/5441201f-6084-4102-a93f-8532f2501f9b" />
