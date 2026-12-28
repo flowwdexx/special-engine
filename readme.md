@@ -71,7 +71,9 @@ Experience new interactions as the story progresses.
 > SAKURAI is currently an independent project and does not have a verified code-signing certificate.
 > 
 > The warning may appear even when launching a legitimate build.
-> 
+
+> [!NOTE]
+>The game only supports Russian language for now.
 
 ## Installation
 
