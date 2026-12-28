@@ -18,6 +18,14 @@ Your decisions affect your reputation, relationships, and the future of the syst
 - Mysterious events and hidden secrets
 - Atmospheric interface and sound design
 
+## Screenshots
+
+<img width="959" height="539" alt="Screenshot 2026-12-28 030004" src="https://github.com/user-attachments/assets/5441201f-6084-4102-a93f-8532f2501f9b" />
+
+<img width="959" height="539" alt="Screenshot 2026-12-28 030111" src="https://github.com/user-attachments/assets/26fd1a8f-bf64-45af-9249-680c8d871457" />
+
+
+
 ## Installation
 
 1. Download the latest release.
