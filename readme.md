@@ -74,6 +74,8 @@ Experience new interactions as the story progresses.
 
 > [!NOTE]
 >The game only supports Russian language for now.
+> 
+> All dialogues on Russian, but most menu features on English
 
 ## Installation
 
