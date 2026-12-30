@@ -100,6 +100,10 @@ Created by **Flowdex**.
 
 Currently in development.
 
+>[!TIP]
+>Please, report bugs or share ideas in the [Issues](https://github.com/flowwdexx/special-engine/issues)
+
 > [!TIP]
 > 
 >*Some conversations are better left unanswered.*
+>
